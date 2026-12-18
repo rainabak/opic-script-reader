@@ -27,7 +27,7 @@
         </div>
         <h1 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight">OPIc Script Reader</h1>
       </div>
-      <span class="text-[11px] sm:text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-lg">7 Topics</span>
+      <span class="text-[11px] sm:text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-lg">8 Topics</span>
     </div>
   </header>
 
@@ -48,6 +48,7 @@
           <option value="workout">05. 🏋️ 운동 루틴 (헬스 & 야외활동)</option>
           <option value="backpain">06. 🩹 허리 통증 (자세 교정 경험)</option>
           <option value="hotel">07. 🏨 호텔 (시설 & 제주 리조트)</option>
+          <option value="travel">08. ✈️ 해외여행 (준비 & 파리 여행)</option>
         </select>
         <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-slate-500">
           <i class="fa-solid fa-chevron-down text-xs sm:text-sm"></i>
@@ -307,10 +308,73 @@
             ]
           }
         ]
+      },
+      travel: {
+        badge: "Topic 08",
+        title: "✈️ Overseas Travel (해외여행)",
+        subtitle: "Q1 해외여행 준비 · Q2 기억에 남는 여행 · Q3 돌발 상황 해결 · 핵심 표현 정리",
+        tabs: [
+          {
+            id: "q1",
+            label: "Q1. 해외여행 준비",
+            questionEn: "Q1: How do you prepare for an overseas trip? What steps do you take before traveling?",
+            questionKo: "해외여행을 준비할 때 어떤 과정을 거치나요? 여행 전에 어떤 준비를 하나요?",
+            sentences: [
+              { en: "Before traveling abroad, I start by researching my destination, including the culture and local customs.", ko: "해외여행을 준비할 때 먼저 여행지의 문화와 현지 정보를 조사합니다." },
+              { en: "I book flights and accommodations in advance to get better deals.", ko: "항공편과 숙소를 미리 예약하여 더 좋은 가격으로 이용할 수 있도록 합니다." },
+              { en: "I also make sure to prepare important documents like my passport and visa.", ko: "또한, 여권과 비자 같은 중요한 서류를 준비하는 것도 필수입니다." },
+              { en: "Packing essentials such as clothes, travel adapters, and medications is also crucial.", ko: "옷, 여행용 어댑터, 상비약 등 필수품을 챙기는 것도 중요합니다." },
+              { en: "Lastly, I check the weather forecast to plan my outfits accordingly.", ko: "마지막으로 날씨를 확인하여 적절한 옷을 준비합니다." }
+            ]
+          },
+          {
+            id: "q2",
+            label: "Q2. 기억에 남는 여행",
+            questionEn: "Q2: What is your most memorable overseas travel experience?",
+            questionKo: "가장 기억에 남는 해외여행 경험은 무엇인가요?",
+            sentences: [
+              { en: "One of my most memorable overseas trips was visiting Paris.", ko: "가장 기억에 남는 해외여행은 파리를 방문했을 때입니다." },
+              { en: "Seeing the Eiffel Tower at night was an unforgettable experience.", ko: "밤에 본 에펠탑의 모습은 정말 잊을 수 없는 장면이었습니다." },
+              { en: "I also enjoyed exploring the Louvre Museum and trying authentic French cuisine.", ko: "루브르 박물관을 탐방하고 정통 프랑스 요리를 맛본 것도 인상적이었습니다." },
+              { en: "Walking along the Seine River and experiencing the city's atmosphere was amazing.", ko: "세느강을 따라 걸으며 도시의 분위기를 느끼는 순간이 특별했습니다." },
+              { en: "The trip gave me a deeper appreciation for art and culture.", ko: "이 여행을 통해 예술과 문화에 대한 이해가 깊어졌습니다." }
+            ]
+          },
+          {
+            id: "q3",
+            label: "Q3. 돌발 상황 해결",
+            questionEn: "Q3: Have you ever faced a problem while traveling abroad? How did you solve it?",
+            questionKo: "해외여행 중 문제가 생긴 적이 있나요? 어떻게 해결했나요?",
+            sentences: [
+              { en: "Yes, I once lost my wallet while traveling in a foreign country.", ko: "네, 해외여행 중 지갑을 잃어버린 적이 있습니다." },
+              { en: "I immediately contacted my bank to freeze my cards and reported the loss to the local police.", ko: "즉시 은행에 연락해 카드 사용을 정지시키고, 현지 경찰에 분실 신고를 했습니다." },
+              { en: "Fortunately, I had some emergency cash in my hotel room, which helped me manage until I got a replacement card.", ko: "다행히 호텔에 비상금을 보관해 두어서 새 카드를 받을 때까지 필요한 비용을 충당할 수 있었습니다." },
+              { en: "It was a stressful experience, but I learned the importance of keeping extra cash and copies of important documents.", ko: "다소 당황스러운 경험이었지만, 비상금을 마련하고 중요한 서류의 사본을 준비하는 것이 얼마나 중요한지 깨닫는 계기가 되었습니다." }
+            ]
+          },
+          {
+            id: "summary",
+            label: "💡 핵심 표현 정리",
+            questionEn: "💡 Key Expressions Summary (핵심 표현 정리)",
+            questionKo: "1. 해외여행 준비하기 · 2. 기억에 남는 해외여행 이야기하기 · 3. 해외여행 중 문제 해결하기",
+            sentences: [
+              { en: "[1. Preparing for an Overseas Trip] I research my destination, including culture and customs.", ko: "여행지의 문화와 현지 정보를 조사합니다." },
+              { en: "I book flights and accommodations in advance.", ko: "항공편과 숙소를 미리 예약합니다." },
+              { en: "I make sure to prepare important documents like my passport and visa.", ko: "여권과 비자 같은 중요한 서류를 준비합니다." },
+              { en: "Packing essentials such as clothes, adapters, and medications is crucial.", ko: "옷, 여행용 어댑터, 상비약 등 필수품을 챙깁니다." },
+              { en: "[2. Talking About a Memorable Overseas Trip] One of my most memorable trips was visiting Paris.", ko: "가장 기억에 남는 여행은 파리를 방문했을 때입니다." },
+              { en: "Seeing the Eiffel Tower at night was unforgettable.", ko: "밤에 본 에펠탑의 모습은 잊을 수 없는 경험이었습니다." },
+              { en: "I enjoyed exploring the Louvre Museum and trying French cuisine.", ko: "루브르 박물관을 탐방하고 프랑스 요리를 맛보는 것이 인상적이었습니다." },
+              { en: "[3. Solving Problems While Traveling Abroad] I once lost my wallet while traveling abroad.", ko: "해외여행 중 지갑을 잃어버린 적이 있습니다." },
+              { en: "I contacted my bank and froze my cards immediately.", ko: "즉시 은행에 연락해 카드 사용을 정지시켰습니다." },
+              { en: "Having emergency cash in my hotel room helped a lot.", ko: "호텔에 보관한 비상금 덕분에 큰 도움이 되었습니다." }
+            ]
+          }
+        ]
       }
     };
 
-    const topicOrder = ['hobbies', 'home', 'weekend', 'health', 'workout', 'backpain', 'hotel'];
+    const topicOrder = ['hobbies', 'home', 'weekend', 'health', 'workout', 'backpain', 'hotel', 'travel'];
     let currentTopic = 'hobbies';
     let currentSubTabIndex = 0;
     let showKorean = true;
